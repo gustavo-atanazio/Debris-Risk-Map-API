@@ -5,9 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class DebrisRiskMapApiApplication {
-
 	public static void main(String[] args) {
 		SpringApplication.run(DebrisRiskMapApiApplication.class, args);
 	}
-
 }
